@@ -1,6 +1,6 @@
 # TaskFlow
 
-Author: Anele Olwethu Jingela
+Author: Anele Olwethu Jingela/n
 Programme: Progree Software Development Internship
 Overview
 TaskFlow is a local full-stack productivity application for creating, organising and tracking tasks. It combines a responsive multi-page frontend with an Express REST API and persistent MySQL storage.
